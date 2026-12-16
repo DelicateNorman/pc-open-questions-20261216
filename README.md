@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Does the Neumann gap tend to 1/4 at the condensation threshold of microcanonical Brownian motion?](critical/README.md)
 - [Can a non-Clifford middle unitary improve two-sided classical shadows of full-support Pauli strings?](shadow/README.md)
 - [Is the square of the unbiased Casati–Prosen triangle map ergodic for every irrational kick?](trianglemap/README.md)
 - [Does Yang pairing maximize the largest eigenvalue of every even fermionic reduction?](yang/README.md)
