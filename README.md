@@ -1,7 +1,8 @@
-# Open questions in statistical physics and quantum information
+# Open questions in physics
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Does a driven rough disk attain unbounded mean energy at equal physical time?](rough/README.md)
 - [What is the sharp stretch for loss of boundary quasiconvexity under plane compression?](crease/README.md)
 - [Do the long-time and rare-collision limits of a heat current commute?](piston/README.md)
 - [What is the least photon number for exact correction of seven losses in two modes?](seven/README.md)
