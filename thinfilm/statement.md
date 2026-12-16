@@ -32,7 +32,7 @@ $$
 $$
 They explicitly leave open the possibility of avoiding this bound without the condition on $F$.
 
-For review, our note proves this order bound for **all polynomial densities through order six**, using the wave equation and adjoint identity in [1]. This rules out those orders in the interval asked about. It leaves higher orders and the general $C^1$ class open. We found no general resolution as of 16 December 2026.
+For review, our note proves this order bound for **all polynomial densities through order six**, using the travelling-wave ODE and adjoint identity in [1]. This rules out those polynomial orders in the interval asked about. It leaves higher orders and the general $C^1$ class open. We found no general resolution as of 16 December 2026.
 
 ### Why it matters
 
