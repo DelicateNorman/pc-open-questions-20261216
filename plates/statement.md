@@ -24,7 +24,7 @@ This is the square of the order parameter in [1, Eq. (5)] divided by $729$. It a
 
 ### Best known result
 
-Rakala et al. [1] report numerical evidence for this phase at and near equal fugacities. The different local observable in [1, Eq. (12) and Fig. 16] is not the target. Mandal et al. [2] simulate a related ensemble allowing vacancies. He [3, Theorem 1.1] proves columnar order at low temperature for a model with a strictly positive lateral attraction. That theorem does not apply at zero attraction and breaks translation symmetry in two directions. We found no proof or refutation of the stated inequality as of 16 December 2026.
+Rakala et al. [1] report numerical evidence for this phase at and near equal fugacities. The different local observable in [1, Eq. (12) and Fig. 16] is not the target. Mandal et al. [2] simulate a related ensemble allowing vacancies. He [3, Theorem 1.1] proves columnar order at low temperature for a model with a strictly positive lateral attraction. The ordered phases there break translation symmetry in two directions; the theorem does not apply at zero attraction. We found no proof or refutation of the stated inequality as of 16 December 2026.
 
 Our accompanying note proves an upper bound $\limsup\mathbb E M_L\le(25/186)^6$ using local resampling, and two exact enumerations agree at $L=4$. Neither proves positivity in the limit.
 
