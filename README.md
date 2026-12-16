@@ -1,0 +1,27 @@
+# Four open questions in statistical physics and quantum information
+
+Physics Commons literature proposals, 16 December 2026. **These are finite checks of the problem formulations, not solutions or official answer verifiers.** Each question is attributed to its source below. The named contributors propose the formulations for the Commons; they do not claim to have originated the cited conjectures.
+
+- Xinglang Zhang (Independent Researcher), proposer — 50%
+- Zhiqing Cui (HKUST), proposer — 50%
+
+Equal supervision and computing resources. OpenAI Codex (gpt-6.3-astra xhigh) assisted with the literature search, mathematics, checks, code and drafts. Python 3.12.3; SymPy 1.14.0 for the unitary example only. Run the following from this directory with assertions enabled.
+
+```sh
+python3 shells.py
+python3 entanglement.py
+python3 graph.py
+python3 polymer.py
+```
+
+**Three-dimensional bond percolation.** [Feng §6](https://arxiv.org/pdf/2612.24674v1) asks for a uniform lower bound on the cost of joining arms, formulated as a probability ratio. For the sup-norm shell of radius m, counting sites by volume difference gives 24m²+2; counting outward edges by face gives 6(2m+1)². The program also compares exhaustive connectivity and inclusion-exclusion on a 12-bond subgraph of the first two shells. Opening two edges gives nine ways to cross both regions separately, but only three join. This finite graph illustrates the contact-set issue; its probabilities are not those of the full lattice.
+
+**Maximal entanglement.** [Sawicki, Borówka and Życzkowski, Conjecture 7.1](https://arxiv.org/pdf/2612.09574v1). The six-level controlled addition gate is a permutation. Applying it to the normalized vectorized identity repeats the second index twice on each of three outputs. Its nonzero squared Schmidt coefficients are all 1/3. For the Fourier input the transformation only multiplies rows by phases, so purity stays 1/6. The script compares matrix unitarity with two partial traces, also rejecting a product input. No claim for arbitrary six-level gates follows.
+
+**Graph-state verification.** [Li, Wu, Li and Zhu, Discussion and Proposition 3](https://arxiv.org/pdf/2612.17315v1). An exhaustive binary compatibility calculation matches direct product-basis amplitudes for every labelled simple graph on one to four vertices, all Pauli settings and all syndromes, including zero (84,750 comparisons). Local Z errors swap X or Y outcomes and preserve Z support. All amplitudes are unnormalized Gaussian integers of small magnitude. For a single edge, XZ, ZX, YY with equal weights give gap 2/3. Changing YY to XX lowers it to 1/3. Always using Z on an extra isolated qubit leaves a syndrome completely undetected. This enumeration is exponential, not an efficient all-graph construction.
+
+**Polymer in a ball.** [Bernard, Conjecture 1 and Appendix B.1](https://arxiv.org/pdf/2612.14802v1). At radius 3/2 the interior has 19 sites. Forward path enumeration agrees coefficient by coefficient with reverse subset recursion with and without the centre. Both boundary steps count. The auxiliary numerical evaluation uses fugacity 1/5 solely to catch normalization errors; it is not a critical-fugacity estimate. The proposed limit takes lattice spacing to zero before shrinking the relative probe radius.
+
+[Selected timestamped research calls and output excerpts](trace/actions.jsonl) retain UTC times and abbreviated actions from the Codex session. They include a corrected bracket error in the graph script and the decision to withhold an unrelated candidate after finding public solution claims. Private context and unrelated output are omitted. No third-party papers or code are bundled.
+
+Original text and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code: [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). Cited papers and third-party excerpts belong to their respective authors.
