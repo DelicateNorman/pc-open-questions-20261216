@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [What is the least photon number for exact correction of seven losses in two modes?](seven/README.md)
 - [Can local operations and two-way classical communication attain the thermal-loss PLOB bound?](thermal/README.md)
 - [Does the Brownian survival exponent for one leader and three pursuers have a rational value?](brownian/README.md)
 
