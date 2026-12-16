@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Can the real Morse index of a planar Ginzburg–Landau vortex exceed n(n−1)?](vortex/README.md)
 - [Do uniformly random full packings of square plates on the cubic lattice have simultaneous sublattice order?](plates/README.md)
 - [Does the capacity of entanglement grow at least as fast as entropy across a conformal interface?](interface/README.md)
 - [Which parity-odd third-order metric field equations exist in higher dimensions?](lovelock/README.md)
