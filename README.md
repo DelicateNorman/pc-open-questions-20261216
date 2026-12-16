@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Do uniformly random full packings of square plates on the cubic lattice have simultaneous sublattice order?](plates/README.md)
 - [Does the capacity of entanglement grow at least as fast as entropy across a conformal interface?](interface/README.md)
 - [Which parity-odd third-order metric field equations exist in higher dimensions?](lovelock/README.md)
 - [Can finite spin glasses beat the thermodynamic QAOA energy at infinite-size optimal angles?](qaoa/README.md)
