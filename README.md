@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Does an infinite XY ladder retain a zero-energy component of a domain wall?](pinning/README.md)
 - [Can rewiring a finite Ising cover delay the first Lee–Yang zero?](covers/README.md)
 - [Are torus dimer winding polynomials elementary-positive at fixed edge counts?](dimers/README.md)
 - [Does a single planar Brownian trajectory admit only one chronological loop-erased arc?](erasure/README.md)
