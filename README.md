@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Can finite spin glasses beat the thermodynamic QAOA energy at infinite-size optimal angles?](qaoa/README.md)
 - [Does the Legendre formula give the full massive scalar triangle in de Sitter?](triangle/README.md)
 - [Do the reflection zeros of a coated conducting sphere satisfy the odd-moment bound at every multipole order?](sphere/README.md)
 - [At fixed purity, can all cross-cut pair concurrences outperform symmetric pairs?](concurrence/README.md)
