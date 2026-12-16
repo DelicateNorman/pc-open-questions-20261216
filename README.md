@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Can rewiring a finite Ising cover delay the first Lee–Yang zero?](covers/README.md)
 - [Are torus dimer winding polynomials elementary-positive at fixed edge counts?](dimers/README.md)
 - [Does a single planar Brownian trajectory admit only one chronological loop-erased arc?](erasure/README.md)
 - [Does a driven rough disk attain unbounded mean energy at equal physical time?](rough/README.md)
