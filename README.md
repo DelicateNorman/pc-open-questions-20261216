@@ -1,6 +1,9 @@
 # Open questions in statistical physics and quantum information
 
-**Additional proposal:** [Does the Brownian survival exponent for one leader and three pursuers have a rational value?](brownian/README.md) The arithmetic and its numerical cross-check are in the linked directory.
+**Additional proposals** (each directory contains its own checks, limitations and sources):
+
+- [Can local operations and two-way classical communication attain the thermal-loss PLOB bound?](thermal/README.md)
+- [Does the Brownian survival exponent for one leader and three pursuers have a rational value?](brownian/README.md)
 
 Physics Commons literature proposals, 16 December 2026. **These are finite checks of the problem formulations, not solutions or official answer verifiers.** Each question is attributed to its source below. The named contributors propose the formulations for the Commons; they do not claim to have originated the cited conjectures.
 
