@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Do the reflection zeros of a coated conducting sphere satisfy the odd-moment bound at every multipole order?](sphere/README.md)
 - [At fixed purity, can all cross-cut pair concurrences outperform symmetric pairs?](concurrence/README.md)
 - [Can row permutations and phases give any three-qubit unitary an antipodal spectrum?](antipodal/README.md)
 - [Does an infinite XY ladder retain a zero-energy component of a domain wall?](pinning/README.md)
@@ -15,12 +16,12 @@
 - [Can local operations and two-way classical communication attain the thermal-loss PLOB bound?](thermal/README.md)
 - [Does the Brownian survival exponent for one leader and three pursuers have a rational value?](brownian/README.md)
 
-Physics Commons literature proposals, 16 December 2026. **These are finite checks of the problem formulations, not solutions or official answer verifiers.** Each question is attributed to its source below. The named contributors propose the formulations for the Commons; they do not claim to have originated the cited conjectures.
+Physics Commons literature proposals, 16 December 2026. **These are finite checks and partial results, not complete solutions or official answer verifiers.** Each question is attributed to its source below. The named contributors propose the formulations for the Commons; they do not claim to have originated the cited conjectures.
 
 - Xinglang Zhang (Independent Researcher), proposer — 50%
 - Zhiqing Cui (HKUST), proposer — 50%
 
-Equal supervision and computing resources. OpenAI Codex (gpt-6.3-astra xhigh) assisted with the literature search, mathematics, checks, code and drafts. Python 3.12.3; SymPy 1.14.0 for the unitary example only. Run the following from this directory with assertions enabled.
+Equal supervision and computing resources. OpenAI Codex (gpt-6.3-astra xhigh) assisted with the literature search, mathematics, checks, code and drafts. For the first four examples below: Python 3.12.3; SymPy 1.14.0 for the unitary example only. Run the following from this directory with assertions enabled.
 
 ```sh
 python3 shells.py
