@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Must the number of cubic Picard–Fuchs generators for a toric Calabi–Yau threefold be zero or maximal?](toric/README.md)
 - [Do higher-order entropies protect positive thin films all the way down to mobility exponent 9/4?](thinfilm/README.md)
 - [Does the Neumann gap tend to 1/4 at the condensation threshold of microcanonical Brownian motion?](critical/README.md)
 - [Can a non-Clifford middle unitary improve two-sided classical shadows of full-support Pauli strings?](shadow/README.md)
