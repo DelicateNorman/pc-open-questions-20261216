@@ -13,15 +13,21 @@ $$
 \Omega=(x^2+y^2)/2+(1-\mu)/r_1+\mu/r_2,\qquad
 \ddot x-2\dot y=\Omega_x,\quad\ddot y+2\dot x=\Omega_y .
 $$
-Write $C=2\Omega-\dot x^2-\dot y^2$ and $l$ for the unique root of $\Omega_x(l,0)=0$ between the masses. Take $C<2\Omega(l,0)$.
+Write $C=2\Omega-\dot x^2-\dot y^2$. Let $x_3<-\mu<l<1-\mu<x_2$ be the three roots of $\Omega_x(x,0)=0$, i.e. the abscissae of $L_3,L_1,L_2$, respectively. Require the strict Jacobi window
+
+$$
+C_{\min}(\mu):=\min_{s\in\mathbb R}2\Omega(l,s)<C<2\Omega(l,0).
+$$
+
+At $\mu=1/2$ the lower endpoint is $11/4$, attained at $L_4,L_5$. Below that endpoint the whole line $x=l$ would be accessible, so the passage test alone would not distinguish the inner neck.
 
 For fixed positive integers $(k_1,k_2)$ consider collision-free periodic orbits of **least** period $P$ satisfying:
 
 * Per period, $x=l$ is met transversely exactly twice, once each way, through the inner passage: at a crossing height $y$ require $2\Omega(l,s)>C$ for every $s$ between $0$ and $y$.
-* All meetings with $y=0$ are transverse. Using the outer sections of [1, Eq. (3); 2, Def. 1], count exactly $k_1$ with $x<-\mu,\ \dot y<0$ and $k_2$ with $x>1-\mu,\ \dot y>0$.
+* Use this explicit interior-realm convention: $x_3<x(t)<x_2$ for **all** $t$, with the two sides of $x=l$ corresponding to the two primary realms. This does not require the outer necks to be energetically closed. All meetings with $y=0$ are transverse. In the outer sections of [1, Eq. (3); 2, Def. 1], require exactly $k_1$ hits with $x<-\mu,\ \dot y<0$ and $k_2$ with $x>1-\mu,\ \dot y>0$ per period. **No retrograde outer hits** are allowed: neither $x<-\mu,\ \dot y>0$ nor $x>1-\mu,\ \dot y<0$ on $y=0$.
 * Choose phase so that $y=\dot x=0$ at $0$ and $P/2$, with $x(0)<l<x(P/2)$. These are the two symmetry hits; they need not be adjacent axis crossings.
 
-A family means a non-singleton connected component of these solutions in $(x(0),\dot y(0),P)$ at fixed $\mu,k_1,k_2$. The passage and component conventions make the scope explicit.
+A family means a non-singleton connected component of these solutions in $(x(0),\dot y(0),P)$ at fixed $\mu,k_1,k_2$. The strict Jacobi window, confinement and component conventions specify our restricted question; they are not asserted to be equivalent to every use of “cycler”.
 
 **Must every such family attain its supremum of $C$ at a nondegenerate saddle-center of the planar return map?** That is, somewhere on it at $C_*=\sup C$, the derivative of the local fixed-energy return near time $P$ is a nonidentity matrix with both multipliers $+1$, and after eliminating one variable its fixed-point equation $g(q,C)=0$ satisfies
 $$
@@ -41,7 +47,7 @@ An elliptic branch can occupy a tiny range of Jacobi constants [1, pp. L052201-3
 
 ### How an answer can be checked
 
-A proof must control the component up to its supremum, ruling out escape through collision, loss of the itinerary, unbounded periods or other limiting mechanisms, and establish the fold there. A counterexample needs one component with no maximizing saddle-center. A validated continuation with rigorous endpoint analysis could suffice. For a local check one can enclose the two section hits, the flight derivatives through second order and the return shear as in the materials. Neither two intersections in a section plot nor a numerical multiplier near $+1$ suffices.
+A proof must control the component up to its supremum, ruling out loss of confinement or of the strict Jacobi window, collision, loss of the itinerary, unbounded periods or other limiting mechanisms, and establish the fold there. A counterexample needs one component with no maximizing saddle-center. A validated continuation with rigorous endpoint analysis could suffice. For a local check one can enclose the two section hits, the flight derivatives through second order and the return shear as in the materials. Neither two intersections in a section plot nor a numerical multiplier near $+1$ suffices.
 
 ### Sources
 

@@ -13,7 +13,7 @@ python3 -B verify.py
 python3 -B controls.py
 ~~~
 
-The first is a fixed, self-contained interval proof, with no stored numerical integration data. It takes about half a minute on the test machine. The second exercises the acceptance conditions, including singular and uncertain Jacobians, a root on the boundary, failures of the geometric tests, and vertical resonances. For a separate **nonrigorous** comparison using SciPy 1.18.1 and NumPy 2.5.5, run:
+The first is a fixed, self-contained interval proof, with no stored numerical integration data. It takes about half a minute on the test machine. The second exercises the acceptance conditions, including exclusion of $C=2.74$ and the threshold $C=2.75$, the confinement barrier, singular and uncertain Jacobians, a root on the boundary, failures of the geometric tests, and vertical resonances. For a separate **nonrigorous** comparison using SciPy 1.18.1 and NumPy 2.5.5, run:
 
 ~~~text
 python3 -B regular.py
@@ -60,9 +60,23 @@ using the Jacobian on the box. The largest observed upper bound was below $1.4\c
 
 [verify.py](verify.py) requires strict positive signs in the first three rows, curvature between −587 and −586 and vertical index between −0.954 and −0.953. See [fold.md](fold.md) for the unrestricted planar return, the vertical index and the extension in mass ratio.
 
-The tubes give $r_i^2>0.00022$ throughout. They prove $y<0$ after launch up to the hit (on the initial step use $v<0$), and on every step either $x<0$ or $u>0$. Thus each zero of $x$ crosses in the positive direction; the final one is the only one. Reflecting gives exactly one crossing of each outer section with the specified sign and just one passage each way across $x=0$. The return at $4T$ is primitive since its initial section occurs only once per period. The orbit is internal: on radius $6/5$ the maximum of $2\Omega$ is $(6/5)^2+1/(6/5-1/2)+1/(6/5+1/2)<7/2$ by convexity in $x$, so this circle is forbidden.
+The tubes give $r_i^2>0.00022$ throughout. They prove $y<0$ after launch up to the hit (on the initial step use $v<0$), and on every step either $x<0$ or $u>0$. Thus each zero of $x$ crosses in the positive direction; the final one is the only one. Reflecting gives exactly one crossing of each outer section with the specified sign and just one passage each way across $x=0$. The return at $4T$ is primitive since its initial section occurs only once per period. In particular there is no retrograde outer hit: the initial outer hit is downward, the opposite one upward, and the reflected open quarter arcs have no axis hits.
 
-This verifies the inner-passage condition too: $l=0$, and $2\Omega(0,y)=y^2+2/\sqrt{1/4+y^2}$ is below $7/2$ on $1/2\le |y|\le 6/5$ (its only interior critical radius there is a minimum). Therefore the crossing has $|y|<1/2$. From there towards zero the expression increases, starting strictly above $C$ because $u>0$.
+## Strict window and confinement
+
+At $x=l$ put $z=s^2$. Then $W(z)=2\Omega(l,s)$ has derivative
+$$
+W'(z)=1-\frac{1-\mu}{((l+\mu)^2+z)^{3/2}}-\frac{\mu}{((l-1+\mu)^2+z)^{3/2}} .
+$$
+Both horizontal distances are less than one. Thus $W'$ starts negative, increases strictly and tends to one. The lower threshold is attained at the unique positive zero of $W'$ in the squared-height variable. For equal masses $l=0$, $z=3/4$, and $C_{\min}=11/4$. Requiring $C_{\min}<C<2\Omega(l,0)$ ensures the central open interval is genuinely separated from the exterior intervals. The segment test in the question picks this central interval.
+
+Here $7/2<C<4$. For $R=9/8$, the maximum of $2\Omega$ on the circle of radius $R$ is
+$$
+R^2+1/(R-1/2)+1/(R+1/2)<7/2 .
+$$
+Indeed both inverse distances there are convex functions of $x$, and the endpoint values agree. The orbit starts inside and cannot cross this forbidden circle. Moreover $\Omega_x(R,0)=R-1/(2(R-1/2)^2)-1/(2(R+1/2)^2)<0$. Since $\Omega_{xx}(x,0)>0$ off the masses and the exterior roots are symmetric, $x_3<-R<R<x_2$. This proves the strict confinement throughout, with margin. The roots, the minimum above and the orbits in the local continuation vary continuously; all strict inequalities and transverse hits persist near equality as used in [the proof](fold.md).
+
+This verifies the inner-passage condition too: $l=0$, and $2\Omega(0,y)=y^2+2/\sqrt{1/4+y^2}$ is below $7/2$ on $1/2\le |y|\le 9/8$ (its only interior critical radius there is a minimum). Therefore the crossing has $|y|<1/2$. From there towards zero the expression increases, starting strictly above $C$ because $u>0$.
 
 ## Error control
 

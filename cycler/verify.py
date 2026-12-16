@@ -30,11 +30,23 @@ def check_geometry(b,fc,faa,z1,w1,z2,w2):
     return sv
 
 
+def check_realm(a, C):
+    """Sufficient equal-mass confinement certificate, not a general orbit test."""
+    require(arb(11)/4 < C < 4, "outside strict inner-gate window")
+    r=arb(9)/8
+    half=arb(1)/2
+    require(-r<a<-half, "bad outer start")
+    # x_2 > r by monotonicity of Omega_x on the right exterior interval.
+    require(r-half/(r-half)**2-half/(r+half)**2 < 0, "outer collinear root")
+    require(r*r+1/(r-half)+1/(r+half)<C, "circle is not forbidden")
+
+
 def verify():
     ctx.prec=264
     p=[arb(z) for z in SEED]
     r=arb("1e-24")
     box=[z+arb(0,r.upper()) for z in p]
+    check_realm(box[0],box[1])
     require(-1<box[0]<-arb(1)/2 and arb(7)/2<box[1]<4 and box[2]>0,
             "wrong geometric domain")
     point,steps,_=integrate(p,51)

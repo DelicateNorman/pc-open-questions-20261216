@@ -1,6 +1,6 @@
 """Adversarial controls for the acceptance conditions; no orbit data assumed."""
 from flint import arb, arb_mat, ctx
-from verify import check_geometry, contract
+from verify import check_geometry, check_realm, contract
 from flow import initial, tube
 
 
@@ -14,6 +14,12 @@ def reject(fun, *args):
 
 def main():
     ctx.prec=264
+    a=arb("-0.515")
+    check_realm(a,arb("3.634"))
+    for C in ("2.74", "2.75", "3.4", "4"):
+        reject(check_realm,a,arb(C))
+    reject(check_realm,arb(-9)/8,arb("3.634"))
+    reject(check_realm,arb(-1)/2,arb("3.634"))
     # The tube must not enclose a passage through the point mass.
     reject(initial,arb("-0.5"),arb(3))
     reject(initial,arb("-0.515"),arb(100))
@@ -36,7 +42,7 @@ def main():
             reject(check_geometry,*bad)
     for w in ([1,0,0,1], [1,1,1,2], [1,-.5,1,.5], [1,-.25,1,.8]):
         reject(check_geometry,*good[:3],*map(arb,w))
-    print("2 positive controls; 20 rejected tests including vertical resonances.")
+    print("3 positive controls; 26 rejected tests including gate, realm and vertical checks.")
 
 
 if __name__=="__main__":
