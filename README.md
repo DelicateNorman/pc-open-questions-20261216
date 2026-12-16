@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [Does the Legendre formula give the full massive scalar triangle in de Sitter?](triangle/README.md)
 - [Do the reflection zeros of a coated conducting sphere satisfy the odd-moment bound at every multipole order?](sphere/README.md)
 - [At fixed purity, can all cross-cut pair concurrences outperform symmetric pairs?](concurrence/README.md)
 - [Can row permutations and phases give any three-qubit unitary an antipodal spectrum?](antipodal/README.md)
