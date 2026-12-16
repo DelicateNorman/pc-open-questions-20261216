@@ -2,6 +2,7 @@
 
 **Additional proposals** (each directory contains its own checks, limitations and sources):
 
+- [At fixed purity, can all cross-cut pair concurrences outperform symmetric pairs?](concurrence/README.md)
 - [Can row permutations and phases give any three-qubit unitary an antipodal spectrum?](antipodal/README.md)
 - [Does an infinite XY ladder retain a zero-energy component of a domain wall?](pinning/README.md)
 - [Can rewiring a finite Ising cover delay the first Lee–Yang zero?](covers/README.md)
