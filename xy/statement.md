@@ -1,4 +1,4 @@
-# Does a strictly uniform magnetic field destroy the overlap with a zero-field XY gauge glass in dimensions up to four?
+# Does a strictly uniform magnetic field destroy the overlap with a zero-field XY gauge glass in dimensions three and four?
 
 ### Field
 
@@ -8,7 +8,7 @@ Statistical physics — disordered magnets, spin glasses and magnetic-field chao
 
 Prove or disprove the strict uniform-field counterpart of Corollary 2 proposed in [1, §III, Eq. (46)].
 
-For $d\in\{1,2,3,4\}$ take the torus $(\mathbb Z/L\mathbb Z)^d$ with $L\ge3$ and $N=L^d$. Orient each nearest-neighbor bond once. Draw its phase $A_{xy}$ independently and uniformly modulo $2\pi$, with $A_{yx}=-A_{xy}$. For angle spins use
+For $d\in\{3,4\}$ take the torus $(\mathbb Z/L\mathbb Z)^d$ with $L\ge3$ and $N=L^d$. Orient each nearest-neighbor bond once. Draw its phase $A_{xy}$ independently and uniformly modulo $2\pi$, with $A_{yx}=-A_{xy}$. For angle spins use
 $$
  H_{A,h}(\theta)=-\sum_{\langle xy\rangle}\cos(\theta_x-\theta_y-A_{xy})-h\sum_x\cos\theta_x.
 $$
@@ -20,13 +20,15 @@ For every fixed $h>0$, must
 $$
  \lim_{L\to\infty}\mathbb E |Q_L|^2=0
 $$
-hold in each of these dimensions? The expectation includes the two separately normalized thermal draws and the disorder. No assumption that a spin-glass phase exists is made.
+hold in both dimensions three and four? The expectation includes the two separately normalized thermal draws and the disorder. No assumption that a spin-glass phase exists is made.
 
 ### Best known result
 
-Okuyama, Ohzeki and Nishimori [1] prove decay with **independent Rayleigh amplitudes** in a common direction. They explicitly leave constant amplitude open; see also [4]. Pei [2, December 2026] obtains a result for a uniform field plus independent Gaussian noise of any fixed positive strength, and other field laws with a Gaussian component after rotational averaging. A strictly uniform field has no such component [2, Remark 1.8 and §7]. The usual complex translation [5] already gives the full conclusion in dimensions one and two from the zero-field replica alone; see the attached derivation. We found no resolution for general fixed $h>0$ in dimensions three and four as of 17 December 2026 UTC.
+Okuyama, Ohzeki and Nishimori [1] prove decay with **independent Rayleigh amplitudes** in a common direction. They explicitly leave constant amplitude open; see also [4]. Pei [2, December 2026] obtains a result for a uniform field plus independent Gaussian noise of any fixed positive strength, and other field laws with a Gaussian component after rotational averaging. A strictly uniform field has no such component [2, Remark 1.8 and §7]. We found no resolution for general fixed $h>0$ in dimensions three and four as of 17 December 2026 UTC.
 
-Our attached partial result for review, for the **strictly uniform** field in all four dimensions, is
+**Remark (settled low dimensions).** For $d=1,2$ the McBryan–Spencer complex translation [5] applied to the zero-field replica gives decay of its two-point function uniformly in the bonds. Conditional independence and the unit bound on the field-replica correlation then imply $\mathbb E|Q_L|^2\to0$ by averaging over pairs. See the low-dimensional note in Materials. These cases are outside the question.
+
+Our attached partial result for review, specialized to $d=3,4$ with the **strictly uniform** field, is
 $$
  T_L=\frac1N\sum_x i\sin(\theta_x)e^{-i\psi_x},\qquad
  \lim_{L\to\infty}\mathbb E|T_L|^2=0,\qquad
@@ -40,7 +42,7 @@ If spin-glass order survives both with and without a field, vanishing of this ov
 
 ### How an answer can be checked
 
-Prove the limit for every allowed $d,\beta,h$, or exhibit fixed parameters and a subsequence with a strictly positive lower bound on the averaged squared overlap. A rigorous argument must preserve the common bonds, the two Gibbs normalizations and the order of limits. Neither symmetry forcing the first moment to vanish nor a bound that deteriorates as added noise goes to zero suffices. Numerical simulations can test finite-size predictions but a thermodynamic conclusion needs analytic or validated uniform estimates.
+Prove the limit in both dimensions for every allowed $d,\beta,h$, or exhibit fixed parameters and a subsequence with a strictly positive lower bound on the averaged squared overlap. A rigorous argument must preserve the common bonds, the two Gibbs normalizations and the order of limits. Neither symmetry forcing the first moment to vanish nor a bound that deteriorates as added noise goes to zero suffices. Numerical simulations can test finite-size predictions but a thermodynamic conclusion needs analytic or validated uniform estimates.
 
 ### Sources
 
