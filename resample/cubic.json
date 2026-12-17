@@ -1,0 +1,12 @@
+{
+  "depth": 2,
+  "b": 1,
+  "keep": "2/3",
+  "values": {
+    "survival": "155/1728",
+    "product": "97/48",
+    "spectral_mean": "1929624/1219075",
+    "joint_survival": "3862840949/72559411200",
+    "correlation": "3279033449/5924704500"
+  }
+}
