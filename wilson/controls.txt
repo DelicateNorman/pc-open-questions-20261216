@@ -1,0 +1,15 @@
+rejected no outer endpoint : missing endpoints
+rejected duplicate nodes : unordered mesh
+rejected fractional entry : bad vector
+rejected wrong perturbation norm at 3/5 : potential norm
+rejected no interior nodes : insufficient lower certificate at 600000
+rejected wrong central vector : central lower bound
+rejected stale trial at outer endpoint : insufficient lower certificate at 600000
+rejected target above trial : central lower bound
+central mean [1.020372670183917107 +/- 1.50e-19] variance [9.1594007e-13 +/- 1.98e-21] lower [1.020372670183587588 +/- 1.68e-19]
+lower PASS: 35 nodes and both outer rays
+rejected upper target below certified lower : insufficient upper certificate
+lattice defects [1.79567168e-7 +/- 2.67e-16] [8.14119306e-7 +/- 4.00e-16] distance [8.97835962e-8 +/- 2.49e-17] energy norm [1.53368284e-6 +/- 7.09e-16]
+corrected upper [1.020372670186450818 +/- 4.39e-19]
+upper PASS
+valid controls passed
