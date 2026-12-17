@@ -1,0 +1,9 @@
+{
+  "radius": 16777216,
+  "extra": 4096,
+  "beta_cold": 5,
+  "beta_warm": 4,
+  "angle_slack": "1/1024",
+  "cut_width": "1/4096",
+  "gap": "1/25"
+}
