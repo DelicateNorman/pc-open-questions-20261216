@@ -1,0 +1,3 @@
+simultaneous leading terms: odd b from 3 to 17
+six nontrivial vertical reductions checked
+known pair phase symbolic; direct fusion passes for 3, rejects 5,7,9
