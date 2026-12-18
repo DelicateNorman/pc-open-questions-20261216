@@ -1,0 +1,21 @@
+{
+  "schema": "squarebias-1",
+  "root": "708819192616379/2038051653120000",
+  "lower": {
+    "width": 12,
+    "states": 5461,
+    "edges": 75153,
+    "power": 24,
+    "base": "1537/100"
+  },
+  "upper": {
+    "width": 14,
+    "states": 13812,
+    "edges": 316038,
+    "power": 24,
+    "base": "2733/100"
+  },
+  "sparse": "141/500",
+  "dense": "54/125",
+  "bins": 10
+}
