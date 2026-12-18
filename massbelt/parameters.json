@@ -1,0 +1,8 @@
+{
+  "log_inverse_gap": 1000,
+  "eta": "1/20",
+  "epsilon": "1/20",
+  "bulge": "2/5",
+  "radial_min": "17/20",
+  "belt_max": "14/25"
+}
